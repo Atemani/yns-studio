@@ -14,14 +14,14 @@
     <path id="yns-n" d="M726 590H945V632Q1005 590 1105 590Q1215 590 1215 682V1255H1000V760H945V1255H726Z"/>
     <path id="yns-s" d="M1400 590H1672Q1780 590 1780 682V797H1563V757H1510V840H1672Q1780 840 1780 940V1160Q1780 1255 1672 1255H1400Q1293 1255 1293 1160V1048H1510V1090H1563V1005H1400Q1293 1005 1293 905V685Q1293 590 1400 590Z"/>
     <g id="yns-letters"><use href="#yns-y"/><use href="#yns-n"/><use href="#yns-s"/></g>
-    <!-- STUDIO : lettres géométriques monolignes (largeur 100, hauteur 140) -->
-    <g id="studio" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path transform="translate(150 856) scale(1.12)" d="M86 16H30Q14 16 14 32V54Q14 70 30 70H70Q86 70 86 86V108Q86 124 70 124H14"/>
-      <path transform="translate(452 856) scale(1.12)" d="M8 16H92M50 16V124"/>
-      <path transform="translate(754 856) scale(1.12)" d="M14 16V94Q14 124 44 124H56Q86 124 86 94V16"/>
-      <path transform="translate(1056 856) scale(1.12)" d="M14 16V124H52Q86 124 86 90V50Q86 16 52 16Z"/>
-      <path transform="translate(1358 856) scale(1.12)" d="M50 16V124"/>
-      <path transform="translate(1660 856) scale(1.12)" d="M44 16H56Q86 16 86 46V94Q86 124 56 124H44Q14 124 14 94V46Q14 16 44 16Z"/>
+    <!-- STUDIO : lettres carrées et allongées (largeur 100, hauteur 230), angles droits -->
+    <g id="studio" fill="none" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4">
+      <path transform="translate(160 815)" d="M83 62V17H17V115H83V213H17V168"/>
+      <path transform="translate(460 815)" d="M0 17H100M50 17V230"/>
+      <path transform="translate(760 815)" d="M17 0V213H83V0"/>
+      <path transform="translate(1060 815)" d="M17 17V213H66L83 196V34L66 17Z"/>
+      <path transform="translate(1360 815)" d="M50 0V230"/>
+      <path transform="translate(1660 815)" d="M17 17H83V213H17Z"/>
     </g>
     <filter id="yns-shadow" filterUnits="userSpaceOnUse" x="96" y="516" width="1758" height="818">
       <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1a0d24" flood-opacity=".45"/>
@@ -36,7 +36,7 @@
   <!-- remplissage dégradé + liseré clair intérieur -->
   <use href="#yns-letters" fill="url(#yns-sunset)" stroke="#f3eef2" stroke-width="14" stroke-linejoin="round"/>
 
-  <!-- STUDIO : fond noir épais puis lettre blanche, pour rester lisible sur le dégradé -->
-  <use href="#studio" stroke="#0b0a0d" stroke-width="68"/>
-  <use href="#studio" stroke="#ffffff" stroke-width="30"/>
+  <!-- STUDIO : fin contour noir puis lettre blanche, pour rester lisible sur le dégradé -->
+  <use href="#studio" stroke="#0b0a0d" stroke-width="50"/>
+  <use href="#studio" stroke="#ffffff" stroke-width="34"/>
 </svg>
