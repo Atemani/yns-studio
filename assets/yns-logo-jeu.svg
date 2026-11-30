@@ -14,14 +14,14 @@
     <path id="yns-n" d="M726 590H945V632Q1005 590 1105 590Q1215 590 1215 682V1255H1000V760H945V1255H726Z"/>
     <path id="yns-s" d="M1400 590H1672Q1780 590 1780 682V797H1563V757H1510V840H1672Q1780 840 1780 940V1160Q1780 1255 1672 1255H1400Q1293 1255 1293 1160V1048H1510V1090H1563V1005H1400Q1293 1005 1293 905V685Q1293 590 1400 590Z"/>
     <g id="yns-letters"><use href="#yns-y"/><use href="#yns-n"/><use href="#yns-s"/></g>
-    <!-- STUDIO : lettres carrées et allongées (largeur 100, hauteur 230), angles droits -->
-    <g id="studio" fill="none" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4">
-      <path transform="translate(160 815)" d="M83 62V17H17V115H83V213H17V168"/>
+    <!-- STUDIO : lettres allongées aux coins arrondis (largeur 100, hauteur 230) -->
+    <g id="studio" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <path transform="translate(160 815)" d="M83 62V45Q83 17 55 17H45Q17 17 17 45V87Q17 115 45 115H55Q83 115 83 143V185Q83 213 55 213H45Q17 213 17 185V168"/>
       <path transform="translate(460 815)" d="M0 17H100M50 17V230"/>
-      <path transform="translate(760 815)" d="M17 0V213H83V0"/>
-      <path transform="translate(1060 815)" d="M17 17V213H66L83 196V34L66 17Z"/>
+      <path transform="translate(760 815)" d="M17 0V185Q17 213 45 213H55Q83 213 83 185V0"/>
+      <path transform="translate(1060 815)" d="M17 17V213H55Q83 213 83 185V45Q83 17 55 17Z"/>
       <path transform="translate(1360 815)" d="M50 0V230"/>
-      <path transform="translate(1660 815)" d="M17 17H83V213H17Z"/>
+      <path transform="translate(1660 815)" d="M45 17H55Q83 17 83 45V185Q83 213 55 213H45Q17 213 17 185V45Q17 17 45 17Z"/>
     </g>
     <filter id="yns-shadow" filterUnits="userSpaceOnUse" x="96" y="516" width="1758" height="818">
       <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1a0d24" flood-opacity=".45"/>
