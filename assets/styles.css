@@ -28,6 +28,7 @@ body{margin:0;min-width:320px} img{max-width:100%} a{color:inherit;text-decorati
 .hero h1 em{font-style:normal;color:var(--blue)}
 .hero-copy>p{max-width:610px;margin-top:34px;color:#353535;font-size:clamp(.98rem,1.13vw,1.2rem);line-height:1.7}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.game-link{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:8px 0;border-bottom:2px solid currentColor;font:600 .74rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.02em}.game-link:hover{color:var(--blue)}.game-link-tag{padding:3px 7px;background:var(--blue);color:#fff;font-size:.62rem;letter-spacing:.06em}
 .hero-art{position:relative;overflow:hidden;background:var(--blue);color:#fff;min-height:500px;padding:27px;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
 .hero-art::before{content:'';position:absolute;width:65%;aspect-ratio:1;top:18%;left:50%;transform:translateX(-50%) rotate(18deg);border:2px solid #ffffff65;border-radius:50%;z-index:-1}
 .hero-art::after{content:'';position:absolute;width:110%;height:65%;bottom:-20%;right:-46%;border:3px solid #fff7;transform:rotate(-18deg);z-index:-1}
