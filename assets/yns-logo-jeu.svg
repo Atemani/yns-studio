@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 516 1758 818" role="img" aria-labelledby="yns-jeu-title">
+  <title id="yns-jeu-title">YNS Studio</title>
+  <defs>
+    <!-- Dégradé coucher de soleil : bleu-violet en haut, rose, orange en bas -->
+    <linearGradient id="yns-sunset" gradientUnits="userSpaceOnUse" x1="0" y1="590" x2="0" y2="1258">
+      <stop offset="0" stop-color="#3f6ae2"/>
+      <stop offset=".32" stop-color="#8a5ad3"/>
+      <stop offset=".62" stop-color="#e2589e"/>
+      <stop offset=".84" stop-color="#f2836f"/>
+      <stop offset="1" stop-color="#f8ad5c"/>
+    </linearGradient>
+    <!-- Lettres YNS (tracé repris de l'idée de logo) -->
+    <path id="yns-y" d="M170 597H385V862H430V597H645V880Q645 1015 515 1015V1250H302V1015Q170 1015 170 880Z"/>
+    <path id="yns-n" d="M726 590H945V632Q1005 590 1105 590Q1215 590 1215 682V1255H1000V760H945V1255H726Z"/>
+    <path id="yns-s" d="M1400 590H1672Q1780 590 1780 682V797H1563V757H1510V840H1672Q1780 840 1780 940V1160Q1780 1255 1672 1255H1400Q1293 1255 1293 1160V1048H1510V1090H1563V1005H1400Q1293 1005 1293 905V685Q1293 590 1400 590Z"/>
+    <g id="yns-letters"><use href="#yns-y"/><use href="#yns-n"/><use href="#yns-s"/></g>
+    <!-- STUDIO : lettres allongées aux coins arrondis (largeur 100, hauteur 230) -->
+    <g id="studio" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <path transform="translate(160 815)" d="M83 62V45Q83 17 55 17H45Q17 17 17 45V87Q17 115 45 115H55Q83 115 83 143V185Q83 213 55 213H45Q17 213 17 185V168"/>
+      <path transform="translate(460 815)" d="M0 17H100M50 17V230"/>
+      <path transform="translate(760 815)" d="M17 0V185Q17 213 45 213H55Q83 213 83 185V0"/>
+      <path transform="translate(1060 815)" d="M17 17V213H55Q83 213 83 185V45Q83 17 55 17Z"/>
+      <path transform="translate(1360 815)" d="M50 0V230"/>
+      <path transform="translate(1660 815)" d="M45 17H55Q83 17 83 45V185Q83 213 55 213H45Q17 213 17 185V45Q17 17 45 17Z"/>
+    </g>
+    <filter id="yns-shadow" filterUnits="userSpaceOnUse" x="96" y="516" width="1758" height="818">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1a0d24" flood-opacity=".45"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#yns-shadow)">
+    <!-- liseré gris extérieur puis contour noir épais -->
+    <use href="#yns-letters" fill="#9b9b9b" stroke="#9b9b9b" stroke-width="122" stroke-linejoin="round"/>
+    <use href="#yns-letters" fill="#0b0a0d" stroke="#0b0a0d" stroke-width="106" stroke-linejoin="round"/>
+  </g>
+  <!-- remplissage dégradé + liseré clair intérieur -->
+  <use href="#yns-letters" fill="url(#yns-sunset)" stroke="#f3eef2" stroke-width="14" stroke-linejoin="round"/>
+
+  <!-- STUDIO : fin contour noir puis lettre blanche, pour rester lisible sur le dégradé -->
+  <use href="#studio" stroke="#0b0a0d" stroke-width="50"/>
+  <use href="#studio" stroke="#ffffff" stroke-width="34"/>
+</svg>
