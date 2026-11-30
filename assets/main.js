@@ -14,7 +14,9 @@
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && !mobile.hidden) { setOpen(false); menu.focus(); }
     });
-    window.addEventListener('resize', () => { if (window.innerWidth > 930) setOpen(false); });
+    // Referme le menu mobile quand on repasse en affichage ordinateur (même seuil que le CSS).
+    const desktop = window.matchMedia('(min-width: 931px)');
+    desktop.addEventListener('change', (event) => { if (event.matches) setOpen(false); });
   }
 
   const form = document.getElementById('quote-form');
@@ -45,8 +47,11 @@
       const body = `Bonjour, je découvre YNS Studio et j'aimerais échanger sur un projet.\n\nNom : ${name}\nPrestation : ${service}\nBudget : ${budget || 'À discuter'}\n\nDescription :\n${message}`;
       const url = 'https://wa.me/33674205368?text=' + encodeURIComponent(body);
       status.textContent = 'WhatsApp va s’ouvrir avec votre message prérempli.';
-      const opened = window.open(url, '_blank', 'noopener,noreferrer');
-      if (!opened) window.location.href = url;
+      // Avec l'option « noopener », window.open renvoie toujours null : on coupe le lien
+      // manuellement pour ne rediriger la page courante que si l'ouverture est bloquée.
+      const opened = window.open(url, '_blank');
+      if (opened) opened.opener = null;
+      else window.location.href = url;
     });
   }
 })();

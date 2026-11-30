@@ -14,6 +14,7 @@ Le site est en HTML/CSS/JavaScript statiques, sans installation de dépendances.
 - Prestations : `services/`
 - Réalisations : `realisations/`
 - Contact : `contact/`
+- Page « Mode jeu » (one-page alternative, univers visuel original inspiré des jeux en monde ouvert) : `mode-jeu/`, avec `assets/mode-jeu.css` et `assets/mode-jeu.js`
 
 Pour un aperçu local : `python3 -m http.server 8000`, puis ouvrir `http://localhost:8000`.
 

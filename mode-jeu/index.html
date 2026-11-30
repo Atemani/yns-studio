@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c1a2b">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="YNS Studio en mode jeu : création web, audiovisuel, IA & automatisation et conseil, présentés comme des missions.">
+  <meta property="og:title" content="YNS Studio — Mode jeu">
+  <meta property="og:description" content="Création web, contenus, automatisation et conseil : choisissez votre mission.">
+  <meta property="og:type" content="website">
+  <title>YNS Studio — Mode jeu</title>
+  <link rel="icon" href="../assets/yns-monogram.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@300;400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/mode-jeu.css">
+  <script src="../assets/mode-jeu.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<!-- Silhouettes réutilisées dans les décors (dessin original) -->
+<svg width="0" height="0" class="sprites" aria-hidden="true" focusable="false">
+  <symbol id="palm" viewBox="0 0 120 220">
+    <path d="M62 220c-3-46-6-92 2-150" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <path d="M64 70C46 52 24 50 4 64c18-6 36-4 60 10z"/>
+    <path d="M64 70C52 44 30 32 10 36c20 4 36 14 54 38z"/>
+    <path d="M64 70c4-26 18-44 40-50-16 12-26 28-34 54z"/>
+    <path d="M64 70c22-14 42-14 56 0-18-6-34-4-52 6z"/>
+    <path d="M64 70c18 0 34 12 42 32-12-14-26-22-44-26z"/>
+    <path d="M64 70c-18 4-30 18-34 38 8-16 20-26 38-32z"/>
+  </symbol>
+  <symbol id="skyline" viewBox="0 0 600 120" preserveAspectRatio="none">
+    <path d="M0 120V84h24V60h16v24h14V40h22v44h12V70h18v14h10V26h8V14h6v12h8v58h16V58h26v26h12V48h20v36h10V66h14v18h22V30h12V18h4v12h12v54h18V62h16v22h10V44h24v40h14V74h12v10h20V52h18v32h12V36h22v48h10V64h16v20h18V56h20v28h14V72h12v12h24V46h18v38h12v36z"/>
+  </symbol>
+</svg>
+
+<header class="hud-bar">
+  <a class="hud-brand" href="./" aria-label="YNS Studio — mode jeu, haut de page">YNS<span>STUDIO</span></a>
+  <nav class="hud-nav" aria-label="Sections de la page">
+    <button type="button" class="hud-shoulder" data-step="-1" aria-label="Section précédente (touche Q)">L1</button>
+    <div class="hud-tabs">
+      <a href="#accueil" class="is-active">Accueil</a>
+      <a href="#missions">Missions</a>
+      <a href="#offres">Offres web</a>
+      <a href="#succes">Succès</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#start">Start</a>
+    </div>
+    <button type="button" class="hud-shoulder" data-step="1" aria-label="Section suivante (touche E)">R1</button>
+  </nav>
+  <a class="hud-classic" href="../">Version classique</a>
+</header>
+
+<main id="main">
+
+  <!-- ACCUEIL -->
+  <section class="hero" id="accueil" data-section>
+    <div class="hero-scene" aria-hidden="true">
+      <div class="sun"></div>
+      <svg class="skyline skyline-back"><use href="#skyline"/></svg>
+      <svg class="skyline skyline-front"><use href="#skyline"/></svg>
+      <svg class="palm palm-l"><use href="#palm"/></svg>
+      <svg class="palm palm-l2"><use href="#palm"/></svg>
+      <svg class="palm palm-r"><use href="#palm"/></svg>
+    </div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="crumb">YNS STUDIO / <b>NOUVELLE PARTIE</b></p>
+        <h1>VOTRE PROJET<br><em>MODE HISTOIRE</em></h1>
+        <p class="hero-lead">Création web, contenus, automatisation et conseil&nbsp;: choisissez votre mission, je vous accompagne jusqu’à la ligne d’arrivée.</p>
+        <div class="hero-actions">
+          <a class="btn btn-pink" href="#start"><span aria-hidden="true">▶</span> Lancer la partie</a>
+          <a class="btn btn-ghost" href="#missions">Voir les missions</a>
+        </div>
+
+        <dl class="spec-sheet">
+          <div><dt>Studio</dt><dd>YNS Studio</dd></div>
+          <div><dt>Base</dt><dd>France / à distance</dd></div>
+          <div><dt>Spécialités</dt><dd>Web · Vidéo · IA · Conseil</dd></div>
+          <div><dt>Premier échange</dt><dd>Gratuit</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-select">
+        <div class="covers" id="covers" tabindex="0" aria-label="Missions disponibles, faites défiler">
+          <a class="cover is-current" href="#mission-web">
+            <svg class="cover-art" viewBox="0 0 300 380" aria-hidden="true">
+              <defs><linearGradient id="sky-web" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="380"><stop offset="0" stop-color="#2a1a4e"/><stop offset=".5" stop-color="#c94f8b"/><stop offset=".85" stop-color="#ff9b62"/><stop offset="1" stop-color="#ffcf7a"/></linearGradient></defs>
+              <rect width="300" height="380" fill="url(#sky-web)"/>
+              <circle cx="150" cy="250" r="78" fill="#ffd88a" opacity=".85"/>
+              <g fill="url(#sky-web)"><rect x="60" y="262" width="180" height="5"/><rect x="60" y="276" width="180" height="7"/><rect x="60" y="292" width="180" height="9"/></g>
+              <svg x="0" y="268" width="300" height="70" fill="#2b173f"><use href="#skyline"/></svg>
+              <rect y="330" width="300" height="50" fill="#1d1230"/>
+              <g transform="translate(58 96)">
+                <rect width="184" height="128" rx="7" fill="#170f29" stroke="#fff" stroke-opacity=".85" stroke-width="2"/>
+                <circle cx="13" cy="12" r="3.5" fill="#ff6fa8"/><circle cx="25" cy="12" r="3.5" fill="#ffc46b"/><circle cx="37" cy="12" r="3.5" fill="#56e3cf"/>
+                <rect x="12" y="30" width="96" height="14" rx="2" fill="#ff6fa8"/>
+                <rect x="12" y="52" width="70" height="6" rx="2" fill="#fff" opacity=".7"/>
+                <rect x="12" y="64" width="84" height="6" rx="2" fill="#fff" opacity=".45"/>
+                <rect x="12" y="84" width="46" height="16" rx="2" fill="#ffc46b"/>
+                <rect x="118" y="30" width="54" height="72" rx="3" fill="#ff9b62" opacity=".9"/>
+                <circle cx="145" cy="58" r="14" fill="#ffd88a"/>
+              </g>
+              <svg x="-14" y="150" width="90" height="190" color="#1d1230" fill="#1d1230"><use href="#palm"/></svg>
+              <svg x="222" y="172" width="80" height="170" color="#1d1230" fill="#1d1230"><use href="#palm"/></svg>
+            </svg>
+            <span class="cover-hud">Mission 01 · Web</span>
+            <span class="cover-title">Création web</span>
+          </a>
+
+          <a class="cover" href="#mission-video">
+            <svg class="cover-art" viewBox="0 0 300 380" aria-hidden="true">
+              <defs><linearGradient id="sky-vid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#160f33"/><stop offset=".55" stop-color="#5a2a8a"/><stop offset="1" stop-color="#ec5490"/></linearGradient></defs>
+              <rect width="300" height="380" fill="url(#sky-vid)"/>
+              <rect y="344" width="300" height="36" fill="#0f0a22" opacity=".85"/>
+              <circle cx="150" cy="160" r="74" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
+              <circle cx="150" cy="160" r="96" fill="none" stroke="#56e3cf" stroke-width="1.5" stroke-dasharray="4 8"/>
+              <path d="M130 122v76l62-38z" fill="#ff6fa8"/>
+              <g fill="#ffc46b"><rect x="38" y="292" width="8" height="26" rx="3"/><rect x="54" y="276" width="8" height="58" rx="3"/><rect x="70" y="286" width="8" height="38" rx="3"/><rect x="86" y="268" width="8" height="74" rx="3"/><rect x="102" y="282" width="8" height="46" rx="3"/><rect x="118" y="294" width="8" height="22" rx="3"/><rect x="134" y="274" width="8" height="62" rx="3"/><rect x="150" y="284" width="8" height="42" rx="3"/><rect x="166" y="270" width="8" height="70" rx="3"/><rect x="182" y="288" width="8" height="34" rx="3"/><rect x="198" y="278" width="8" height="54" rx="3"/><rect x="214" y="292" width="8" height="26" rx="3"/><rect x="230" y="282" width="8" height="46" rx="3"/><rect x="246" y="290" width="8" height="30" rx="3"/></g>
+            </svg>
+            <span class="cover-hud">Mission 02 · Vidéo</span>
+            <span class="cover-title">Audiovisuel</span>
+          </a>
+
+          <a class="cover" href="#mission-ia">
+            <svg class="cover-art" viewBox="0 0 300 380" aria-hidden="true">
+              <defs><linearGradient id="sky-ia" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1c2e"/><stop offset=".55" stop-color="#2c2f6e"/><stop offset="1" stop-color="#a03f8f"/></linearGradient></defs>
+              <rect width="300" height="380" fill="url(#sky-ia)"/>
+              <g stroke="#56e3cf" stroke-width="2" opacity=".75" fill="none">
+                <path d="M60 90L150 150 240 80M150 150L90 250 150 300 230 230 150 150M60 90l30 160M240 80l-10 150"/>
+              </g>
+              <g fill="#0f1c2e" stroke="#56e3cf" stroke-width="3"><circle cx="60" cy="90" r="12"/><circle cx="240" cy="80" r="12"/><circle cx="90" cy="250" r="12"/><circle cx="230" cy="230" r="12"/><circle cx="150" cy="300" r="12"/></g>
+              <circle cx="150" cy="150" r="30" fill="#ff6fa8"/>
+              <circle cx="150" cy="150" r="44" fill="none" stroke="#ff6fa8" stroke-width="2" opacity=".6"/>
+              <text x="150" y="160" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="26" fill="#fff">IA</text>
+            </svg>
+            <span class="cover-hud">Mission 03 · IA</span>
+            <span class="cover-title">IA &amp; automatisation</span>
+          </a>
+
+          <a class="cover" href="#mission-conseil">
+            <svg class="cover-art" viewBox="0 0 300 380" aria-hidden="true">
+              <defs><linearGradient id="sky-map" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24163f"/><stop offset=".6" stop-color="#7a2f6d"/><stop offset="1" stop-color="#ff8a5c"/></linearGradient></defs>
+              <rect width="300" height="380" fill="url(#sky-map)"/>
+              <g stroke="#fff" stroke-opacity=".13"><path d="M0 60h300M0 120h300M0 180h300M0 240h300M0 300h300M50 0v380M110 0v380M170 0v380M230 0v380"/></g>
+              <g fill="none" stroke="#1b1030" stroke-width="16" stroke-linecap="round" opacity=".55"><path d="M-10 300C60 290 70 220 130 210s90-70 180-60"/><path d="M90 -10c10 90-20 150 40 220s40 130 30 180"/></g>
+              <path d="M44 316C80 300 96 250 132 226s70-60 108-102" fill="none" stroke="#ffc46b" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+              <circle cx="44" cy="316" r="10" fill="#56e3cf"/>
+              <path d="M240 64c-18 0-30 13-30 29 0 22 30 49 30 49s30-27 30-49c0-16-12-29-30-29z" fill="#ff6fa8"/>
+              <circle cx="240" cy="93" r="10" fill="#24163f"/>
+              <rect x="122" y="216" width="18" height="18" transform="rotate(45 131 225)" fill="#fff"/>
+            </svg>
+            <span class="cover-hud">Mission 04 · Conseil</span>
+            <span class="cover-title">Conseil &amp; pilotage</span>
+          </a>
+        </div>
+        <div class="cover-controls">
+          <p class="cover-count" aria-live="polite"><b id="cover-index">1</b> / <span>4</span></p>
+          <div>
+            <button type="button" class="round-btn" data-cover="-1" aria-label="Mission précédente">←</button>
+            <button type="button" class="round-btn" data-cover="1" aria-label="Mission suivante">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track">
+    <span>WEB ✦ E-COMMERCE ✦ VIDÉO ✦ PODCAST ✦ MOTION ✦ AUTOMATISATION ✦ IA ✦ CONSEIL ✦ PILOTAGE ✦&nbsp;</span><span>WEB ✦ E-COMMERCE ✦ VIDÉO ✦ PODCAST ✦ MOTION ✦ AUTOMATISATION ✦ IA ✦ CONSEIL ✦ PILOTAGE ✦&nbsp;</span>
+  </div></div>
+
+  <!-- MISSIONS -->
+  <section class="section missions" id="missions" data-section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="crumb">MENU / <b>MISSIONS DISPONIBLES</b></p>
+        <h2>CHOISISSEZ<br><em>VOTRE MISSION</em></h2>
+        <p>Pas besoin de connaître les termes techniques. Choisissez ce que vous voulez faire avancer&nbsp;: le reste se cadre ensemble.</p>
+      </div>
+
+      <div class="mission-list">
+        <article class="mission" id="mission-web" style="--accent:#ff6fa8">
+          <header><span class="mission-no">Mission 01</span><span class="mission-tag">Web &amp; e-commerce</span></header>
+          <h3>Créer ou refaire<br>mon site</h3>
+          <p>Un site adapté à votre activité, sans complexité inutile&nbsp;: landing, one-page, site vitrine ou boutique Shopify.</p>
+          <ul class="objectives" aria-label="Objectifs">
+            <li>Design responsive ordinateur, tablette et téléphone</li>
+            <li>Rédaction assistée par IA, dans le volume prévu</li>
+            <li>Référencement technique de base</li>
+            <li>Mise en ligne et deux séries de retours</li>
+          </ul>
+          <footer><div class="reward"><small>Tarif</small><strong>dès 290&nbsp;€</strong></div><a class="mission-go" href="../services/creation-web/">Lancer la mission <span aria-hidden="true">▸</span></a></footer>
+        </article>
+
+        <article class="mission" id="mission-video" style="--accent:#ffc46b">
+          <header><span class="mission-no">Mission 02</span><span class="mission-tag">Audiovisuel &amp; contenus</span></header>
+          <h3>Produire<br>des contenus</h3>
+          <p>Montage, formats courts, podcasts ou vidéo de présentation, pensés pour les plateformes où votre public vous découvre.</p>
+          <ul class="objectives" aria-label="Objectifs">
+            <li>Montage court (Reel, Short, TikTok) dès 120&nbsp;€</li>
+            <li>Pack de quatre vidéos dès 450&nbsp;€</li>
+            <li>Podcast &amp; vidéo longue sur devis</li>
+            <li>Motion &amp; création graphique sur devis</li>
+          </ul>
+          <footer><div class="reward"><small>Tarif</small><strong>dès 120&nbsp;€</strong></div><a class="mission-go" href="../services/audiovisuel/">Lancer la mission <span aria-hidden="true">▸</span></a></footer>
+        </article>
+
+        <article class="mission" id="mission-ia" style="--accent:#56e3cf">
+          <header><span class="mission-no">Mission 03</span><span class="mission-tag">IA &amp; automatisation</span></header>
+          <h3>Automatiser<br>mon activité</h3>
+          <p>On commence par comprendre votre fonctionnement, puis on construit une solution utile. Pas de solution magique.</p>
+          <ul class="objectives" aria-label="Objectifs">
+            <li>Limiter les ressaisies entre vos outils</li>
+            <li>Automatiser les tâches récurrentes de façon fiable</li>
+            <li>Un assistant IA pour une mission précise</li>
+            <li>Un outil interne adapté au métier</li>
+          </ul>
+          <footer><div class="reward"><small>Diagnostic initial</small><strong>Gratuit</strong></div><a class="mission-go" href="../services/automatisation/">Lancer la mission <span aria-hidden="true">▸</span></a></footer>
+        </article>
+
+        <article class="mission" id="mission-conseil" style="--accent:#ff8a5c">
+          <header><span class="mission-no">Mission 04</span><span class="mission-tag">Conseil &amp; pilotage</span></header>
+          <h3>Faire avancer<br>mon projet</h3>
+          <p>Application, service digital ou projet à développer&nbsp;: clarifier les choix, structurer les étapes, coordonner la réalisation.</p>
+          <ul class="objectives" aria-label="Objectifs">
+            <li>Cadrer une idée en étapes concrètes</li>
+            <li>Concevoir un produit digital</li>
+            <li>Piloter un développement</li>
+            <li>Développer une stratégie</li>
+          </ul>
+          <footer><div class="reward"><small>Premier rendez-vous</small><strong>Gratuit</strong></div><a class="mission-go" href="../services/conseil/">Lancer la mission <span aria-hidden="true">▸</span></a></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFRES WEB -->
+  <section class="section loadout" id="offres" data-section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="crumb">MISSION 01 / <b>SÉLECTION DE L’ÉQUIPEMENT</b></p>
+        <h2>UN SITE. UN BUDGET.<br><em>VOTRE FORMAT.</em></h2>
+        <p>Des prix «&nbsp;à partir de&nbsp;»&nbsp;: le montant définitif dépend du nombre de pages, de la personnalisation et des fonctionnalités.</p>
+      </div>
+
+      <div class="loadout-grid">
+        <div class="loadout-tabs" role="tablist" aria-label="Offres web">
+          <button type="button" role="tab" id="tab-landing" aria-controls="panel-landing" aria-selected="true"><span>Landing</span><b>290&nbsp;€</b></button>
+          <button type="button" role="tab" id="tab-presence" aria-controls="panel-presence" aria-selected="false"><span>Présence</span><b>490&nbsp;€</b></button>
+          <button type="button" role="tab" id="tab-visibilite" aria-controls="panel-visibilite" aria-selected="false"><span>Visibilité</span><b>790&nbsp;€</b></button>
+          <button type="button" role="tab" id="tab-shopify" aria-controls="panel-shopify" aria-selected="false"><span>Shopify</span><b>990&nbsp;€</b></button>
+          <button type="button" role="tab" id="tab-signature" aria-controls="panel-signature" aria-selected="false"><span>Signature</span><b>1&nbsp;290&nbsp;€</b></button>
+        </div>
+
+        <div class="loadout-panels">
+          <article class="loadout-panel" role="tabpanel" id="panel-landing" aria-labelledby="tab-landing">
+            <p class="panel-kicker">Offre web 01</p><h3>Landing</h3>
+            <p>Une page dédiée à une offre, un lancement ou une campagne.</p>
+            <ul><li>1 page ciblée</li><li>Sections essentielles</li><li>Contact ou appel à l’action</li></ul>
+            <p class="panel-price"><small>À partir de</small>290&nbsp;€</p>
+            <a class="btn btn-pink" href="../contact/?service=Site%20internet">Choisir cette offre</a>
+          </article>
+          <article class="loadout-panel" role="tabpanel" id="panel-presence" aria-labelledby="tab-presence">
+            <p class="panel-kicker">Offre web 02</p><h3>Présence</h3>
+            <p>Un site one-page pour présenter votre activité avec clarté.</p>
+            <ul><li>1 page complète</li><li>Présentation et services</li><li>Contact et informations utiles</li></ul>
+            <p class="panel-price"><small>À partir de</small>490&nbsp;€</p>
+            <a class="btn btn-pink" href="../contact/?service=Site%20internet">Choisir cette offre</a>
+          </article>
+          <article class="loadout-panel" role="tabpanel" id="panel-visibilite" aria-labelledby="tab-visibilite">
+            <p class="panel-kicker">Offre web 03</p><h3>Visibilité</h3>
+            <p>Un véritable site vitrine pour les entreprises et indépendants.</p>
+            <ul><li>3 à 5 pages</li><li>Structure et navigation</li><li>Formulaire de contact simple</li></ul>
+            <p class="panel-price"><small>À partir de</small>790&nbsp;€</p>
+            <a class="btn btn-pink" href="../contact/?service=Site%20internet">Choisir cette offre</a>
+          </article>
+          <article class="loadout-panel" role="tabpanel" id="panel-shopify" aria-labelledby="tab-shopify">
+            <p class="panel-kicker">E-commerce</p><h3>Shopify</h3>
+            <p>Une boutique pour vendre en ligne.</p>
+            <ul><li>Configuration de la boutique</li><li>Personnalisation du thème</li><li>Premiers produits et parcours d’achat</li></ul>
+            <p class="panel-price"><small>À partir de</small>990&nbsp;€</p>
+            <a class="btn btn-pink" href="../contact/?service=Boutique%20Shopify">Choisir cette offre</a>
+          </article>
+          <article class="loadout-panel" role="tabpanel" id="panel-signature" aria-labelledby="tab-signature">
+            <p class="panel-kicker">Offre web 04</p><h3>Signature</h3>
+            <p>Une identité web plus personnalisée et des pages plus travaillées.</p>
+            <ul><li>Cadrage renforcé</li><li>Conception graphique avancée</li><li>Fonctionnalités selon devis</li></ul>
+            <p class="panel-price"><small>À partir de</small>1&nbsp;290&nbsp;€</p>
+            <a class="btn btn-pink" href="../contact/?service=Site%20internet">Choisir cette offre</a>
+          </article>
+        </div>
+      </div>
+
+      <p class="loadout-note">Inclus dans le socle&nbsp;: responsive, rédaction assistée par IA, images fournies ou issues de banques d’images, SEO technique de base, mise en ligne, deux séries de retours. Hébergement et nom de domaine non inclus. Visuels IA travaillés, photographie, SEO avancé et fonctions spécifiques en option.</p>
+    </div>
+  </section>
+
+  <!-- SUCCÈS -->
+  <section class="section achievements" id="succes" data-section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="crumb">PROFIL / <b>SUCCÈS DÉBLOQUÉS</b></p>
+        <h2>LE TRAVAIL<br><em>PARLE.</em></h2>
+        <p>Des projets professionnels et personnels, présentés selon mon rôle réel.</p>
+      </div>
+
+      <div class="achievement-grid">
+        <a class="achievement" href="../realisations/#linlock">
+          <div class="achievement-media" style="--plate:#010101"><img src="../assets/linlock.webp" alt="Logo Lin&amp;Lock" width="500" height="500" loading="lazy"></div>
+          <div class="achievement-body"><span class="badge">Projet professionnel</span><h3>Lin&amp;Lock</h3><p>Service de location de linge via casiers connectés&nbsp;: site, communication, coordination.</p></div>
+        </a>
+        <a class="achievement achievement-stat" href="../realisations/#mochiauto">
+          <div class="achievement-media"><p class="big-stat">11K<small>abonnés en huit mois</small></p></div>
+          <div class="achievement-body"><span class="badge">Projet personnel</span><h3>MochiAuto</h3><p>Micro-média automobile sur Instagram en 2023&nbsp;: environ 200 publications, production et montage.</p></div>
+        </a>
+        <a class="achievement" href="../realisations/#dieuzy">
+          <div class="achievement-media" style="--plate:#212121"><img src="../assets/dieuzy.webp" alt="Logo Dieuzy" width="696" height="254" loading="lazy"></div>
+          <div class="achievement-body"><span class="badge">Alternance</span><h3>Dieuzy</h3><p>Communication en entreprise&nbsp;: coordination de prestataires, outils web, supports commerciaux.</p></div>
+        </a>
+        <a class="achievement" href="../realisations/">
+          <div class="achievement-media achievement-duo" style="--plate:#000"><img src="../assets/dolce-vita.webp" alt="Logo Dolce Vita" width="379" height="359" loading="lazy"><img src="../assets/pizza-love.webp" alt="Logo Pizza &amp; Love" width="646" height="317" loading="lazy"></div>
+          <div class="achievement-body"><span class="badge">Création graphique</span><h3>Menus de restaurants</h3><p>Mise en page et supports imprimés. Les logos appartiennent aux établissements.</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+  <section class="section route" id="parcours" data-section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="crumb">CARTE / <b>ITINÉRAIRE</b></p>
+        <h2>QUATRE<br><em>CHECKPOINTS.</em></h2>
+        <p>Une méthode simple, des étapes claires et des validations explicites.</p>
+      </div>
+      <ol class="checkpoints">
+        <li><span class="cp-dot" aria-hidden="true"></span><b>01</b><h3>On échange.</h3><p>Un premier rendez-vous pour comprendre votre activité, vos objectifs et vos contraintes.</p></li>
+        <li><span class="cp-dot" aria-hidden="true"></span><b>02</b><h3>On cadre.</h3><p>Une solution proposée, des livrables précis, un budget et des étapes définies.</p></li>
+        <li><span class="cp-dot" aria-hidden="true"></span><b>03</b><h3>On crée.</h3><p>Conception, production, échanges et validations au fil de la réalisation.</p></li>
+        <li><span class="cp-dot cp-goal" aria-hidden="true"></span><b>04</b><h3>On livre.</h3><p>Mise en ligne ou remise des livrables, prise en main et suivi si nécessaire.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- START -->
+  <section class="start" id="start" data-section>
+    <div class="hero-scene start-scene" aria-hidden="true">
+      <div class="sun"></div>
+      <svg class="skyline skyline-front"><use href="#skyline"/></svg>
+      <svg class="palm palm-l"><use href="#palm"/></svg>
+      <svg class="palm palm-r"><use href="#palm"/></svg>
+    </div>
+    <div class="wrap start-inner">
+      <p class="crumb">PRÊT&nbsp;? / <b>APPUYEZ SUR START</b></p>
+      <h2>LANCEZ<br><em>LA PARTIE.</em></h2>
+      <p>Un besoin précis ou juste une idée en tête&nbsp;? Le premier échange est gratuit et sans engagement.</p>
+      <div class="hero-actions">
+        <a class="btn btn-pink btn-big" href="https://wa.me/33674205368?text=Bonjour%2C%20je%20d%C3%A9couvre%20YNS%20Studio%20et%20j%E2%80%99aimerais%20%C3%A9changer%20sur%20un%20projet." target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Start sur WhatsApp</a>
+        <a class="btn btn-ghost" href="../contact/">Formulaire de contact</a>
+      </div>
+      <p class="press-start" aria-hidden="true">— Appuyez sur Start —</p>
+    </div>
+  </section>
+</main>
+
+<footer class="hud-footer">
+  <div class="wrap">
+    <p><b>YNS Studio</b> — Studio digital indépendant. France / à distance &amp; sur projet.</p>
+    <nav aria-label="Liens de pied de page"><a href="../">Version classique du site</a><a href="../realisations/">Réalisations</a><a href="../mentions-legales/">Informations légales</a></nav>
+    <p class="fine">Univers visuel original inspiré des jeux en monde ouvert, sans lien avec un éditeur de jeu vidéo.</p>
+  </div>
+</footer>
+</body>
+</html>
